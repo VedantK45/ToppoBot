@@ -1,4 +1,4 @@
-# 🤖 ToppoBot – Offline RAG-Based Document Chatbot
+# 🤖 ToppoBot – RAG-Based Document Chatbot
 
 ToppoBot is a locally running document-based chatbot that uses **Retrieval-Augmented Generation (RAG)** to answer queries from internal company documents (PDFs, TXT, DOCX). It is designed for enterprise environments where data privacy and offline access are critical.
 
@@ -11,7 +11,7 @@ ToppoBot is a locally running document-based chatbot that uses **Retrieval-Augme
 - 🧠 **Semantic Search**: Uses FAISS + sentence transformers for high-quality chunk retrieval.
 - 💬 **Conversational Chat UI**: Built with Streamlit for a clean, chat-like interface.
 - 🏭 **Enterprise-Ready**: Designed for internal usage in companies like film manufacturing firms.
-- 🔌 **API-based (Groq/OpenAI/Mistral optional)** or completely **offline LLM** using GGUF models.
+- 🔌 **API-based (Groq/OpenAI/Mistral optional)** .
 
 ---
 
