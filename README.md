@@ -1,13 +1,13 @@
 # 🤖 ToppoBot – RAG-Based Document Chatbot
 
-ToppoBot is a locally running document-based chatbot that uses **Retrieval-Augmented Generation (RAG)** to answer queries from internal company documents (PDFs, TXT, DOCX). It is designed for enterprise environments where data privacy and offline access are critical.
+ToppoBot is a locally running document-based chatbot that uses **Retrieval-Augmented Generation (RAG)** to answer queries from internal company documents (PDFs,XLSXs). It is designed for enterprise environments where data privacy and offline access are critical.
 
 ---
 
 ## 🚀 Features
 
 - ✅ **Document-based Q&A**: Answers questions from uploaded internal documents.
-- 📄 **Multi-format Loader**: Supports PDF, DOCX, and TXT files.
+- 📄 **Multi-format Loader**: Supports PDF, XLSXs files.
 - 🧠 **Semantic Search**: Uses FAISS + sentence transformers for high-quality chunk retrieval.
 - 💬 **Conversational Chat UI**: Built with Streamlit for a clean, chat-like interface.
 - 🏭 **Enterprise-Ready**: Designed for internal usage in companies like film manufacturing firms.
